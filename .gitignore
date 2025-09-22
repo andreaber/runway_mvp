@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+
+# Variables secretas
+.env
+
+# Archivos temporales / cachés
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Salidas generadas
+*.mp4
+*.png
+*.jpg
+*.jpeg
